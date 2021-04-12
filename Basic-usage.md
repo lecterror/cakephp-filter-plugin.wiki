@@ -110,7 +110,7 @@ There are of course some other options for the plugin:
 
 Advanced usage includes using Model callbacks (`beforeDataFilter()` and `afterDataFilter()`), creating custom fields in the search form, handling their input etc.. If there's interest in that, let me know and I'll do my best to write some examples in another article.
 
-**Update 21/04/2011:** About that, here it is: [CakePHP Filter Plugin advanced usage](/articles/view/cakephp-filter-plugin-advanced-usage)
+**Update 21/04/2011:** About that, here it is: [CakePHP Filter Plugin advanced usage](https://github.com/lecterror/cakephp-filter-plugin/wiki/Advanced-usage)
 
 ## Code
 
